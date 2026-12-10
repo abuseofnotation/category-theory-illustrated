@@ -756,7 +756,7 @@ Then we are able to determine which propositions follow from any proposition by 
 
 ![Logic as an order](../05_logic/heyting_algebra_path.svg)
 
-Note that we also have to graph the compostite of the composite propositions, which will make our list infinite (drawing such diagrams is very hard and I can never be quite sure which is the correct place for each proposition, so please report me any errors you might see: I can send you a 100$ check, like Donald Knuth, but only if you promise not to cash it, as I am broke).
+Note that we also have to graph the composite of the composite propositions, which will make our list infinite (drawing such diagrams is very hard and I can never be quite sure which is the correct place for each proposition, so please report me any errors you might see: I can send you a 100$ check, like Donald Knuth, but only if you promise not to cash it, as I am broke).
 
 ![Logic as an order](../05_logic/heyting_algebra_full.svg)
 
