@@ -381,7 +381,7 @@ The original formulation of the BHK interpretation is not based on any particula
 
 ### The And and Or operations
 
-As the existence of a proof of a proposition is taken to mean that the proposition is true, the definitions of *and* is rather simple --- the proof of that proposition $$A ∧ B$
+As the existence of a proof of a proposition is taken to mean that the proposition is true, the definitions of *and* is rather simple --- the proof of that proposition $A ∧ B$
 
 ![And in the classical interpretation](../05_logic/classical_and.svg)
 
