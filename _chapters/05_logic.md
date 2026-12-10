@@ -381,7 +381,7 @@ The original formulation of the BHK interpretation is not based on any particula
 
 ### The And and Or operations
 
-As the existence of a proof of a proposition is taken to mean that the proposition is true, the definitions of *and* is rather simple --- the proof of that proposition $$A ∧ B$
+As the existence of a proof of a proposition is taken to mean that the proposition is true, the definitions of *and* is rather simple --- the proof of that proposition $A ∧ B$
 
 ![And in the classical interpretation](../05_logic/classical_and.svg)
 
@@ -498,7 +498,7 @@ But as usual there is a caveat --- not all categories can be converted to logica
 
 Categories that adhere to these criteria are called *bicartesian closed categories*.  But before describing them them directly, we would start with a similar but simpler structures that we already examined --- orders.
 
-**Task 5:** There is a special types of programming languages called "proof assistants" that help you verify logical proofs. Install a proof assistant and try to see how it works. I recommend the Coq Tutorial by Mike Nahas for Coq/Roql, the Natural Numbers Game for Lean or the HoTT Game for Agda.
+**Task 5:** There is a special types of programming languages called "proof assistants" that help you verify logical proofs. Install a proof assistant and try to see how it works. I recommend the Coq Tutorial by Mike Nahas for Coq/Rocq, the Natural Numbers Game for Lean or the HoTT Game for Agda.
 
 **Task 6:** We will concentrate on proving that some categories form logics. But meanwhile, you can prove that all logics form categories, using the definition of a category that we used in the previous chapter. 
 
@@ -756,7 +756,7 @@ Then we are able to determine which propositions follow from any proposition by 
 
 ![Logic as an order](../05_logic/heyting_algebra_path.svg)
 
-Note that we also have to graph the compostite of the composite propositions, which will make our list infinite (drawing such diagrams is very hard and I can never be quite sure which is the correct place for each proposition, so please report me any errors you might see: I can send you a 100$ check, like Donald Knuth, but only if you promise not to cash it, as I am broke).
+Note that we also have to graph the composite of the composite propositions, which will make our list infinite (drawing such diagrams is very hard and I can never be quite sure which is the correct place for each proposition, so please report me any errors you might see: I can send you a 100$ check, like Donald Knuth, but only if you promise not to cash it, as I am broke).
 
 ![Logic as an order](../05_logic/heyting_algebra_full.svg)
 

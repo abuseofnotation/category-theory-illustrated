@@ -200,7 +200,7 @@ The *least upper bound* of two elements that are connected as part of an order i
 
 ![Join](../04_order/join.svg)
 
-The join of $a$ and $b$ is the smallest element $c$ that is bigger than then, formally:
+The join of $a$ and $b$ is the smallest element $c$ that is bigger than $a$ and $b$, formally:
 
 {: .definition}
 
