@@ -498,7 +498,7 @@ But as usual there is a caveat --- not all categories can be converted to logica
 
 Categories that adhere to these criteria are called *bicartesian closed categories*.  But before describing them them directly, we would start with a similar but simpler structures that we already examined --- orders.
 
-**Task 5:** There is a special types of programming languages called "proof assistants" that help you verify logical proofs. Install a proof assistant and try to see how it works. I recommend the Coq Tutorial by Mike Nahas for Coq/Roql, the Natural Numbers Game for Lean or the HoTT Game for Agda.
+**Task 5:** There is a special types of programming languages called "proof assistants" that help you verify logical proofs. Install a proof assistant and try to see how it works. I recommend the Coq Tutorial by Mike Nahas for Coq/Rocq, the Natural Numbers Game for Lean or the HoTT Game for Agda.
 
 **Task 6:** We will concentrate on proving that some categories form logics. But meanwhile, you can prove that all logics form categories, using the definition of a category that we used in the previous chapter. 
 
